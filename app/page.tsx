@@ -93,7 +93,7 @@ export default function Home() {
             key={p.name}
             href={p.href}
             {...(p.external ? { target: "_blank", rel: "noopener" } : {})}
-            className="group flex items-center gap-[14px] border-b border-[#e5e5e5] px-5 py-[14px] transition-colors duration-200 md:flex-wrap md:gap-x-6 md:gap-y-3 md:px-6 md:py-3 md:hover:bg-[#f5f5f5]"
+            className="group flex items-center gap-[14px] border-b border-[#e5e5e5] px-5 py-[14px] transition-colors duration-200 md:grid md:grid-cols-[72px_128px_minmax(0,1fr)_minmax(0,2fr)_104px] md:gap-6 md:px-6 md:py-3 md:hover:bg-[#f5f5f5]"
           >
             <span className="w-[34px] flex-none text-[28px] leading-8 font-light tracking-[-.04em] tabular-nums text-[#d4d4d4] md:w-[72px] md:text-[48px] md:leading-[48px]">
               {p.num}
@@ -103,13 +103,13 @@ export default function Home() {
               <img src={p.thumb} alt={p.name} className={`block h-full w-full object-cover transition-transform duration-500 ${EASE} md:group-hover:scale-[1.06]`} />
             </span>
             <span className="flex min-w-0 flex-1 flex-col gap-[3px] md:contents">
-              <span className={`text-[15px] leading-5 font-medium transition-transform duration-300 ${EASE} md:flex-[1_1_260px] md:group-hover:translate-x-2`}>
+              <span className={`text-[15px] leading-5 font-medium transition-transform duration-300 ${EASE} md:min-w-0 md:group-hover:translate-x-2`}>
                 {p.name}
               </span>
-              <span className="text-[12px] leading-4 text-[#737373] md:flex-[2_1_320px] md:text-[13px] md:leading-[18px]">{p.kind}</span>
+              <span className="text-[12px] leading-4 text-[#737373] md:min-w-0 md:text-[13px] md:leading-[18px]">{p.kind}</span>
             </span>
             <span aria-hidden="true" className="flex-none text-[#737373] md:hidden">→</span>
-            <span className="hidden flex-none whitespace-pre text-[#737373] md:inline md:group-hover:text-[#111]">
+            <span className="hidden flex-none whitespace-pre text-right text-[#737373] md:inline md:group-hover:text-[#111]">
               {p.link}
               <span className="opacity-0 transition-opacity duration-200 group-hover:opacity-100">{p.external ? "  ↗" : "  →"}</span>
             </span>
