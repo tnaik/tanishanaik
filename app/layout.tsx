@@ -1,10 +1,9 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Inter, Bebas_Neue } from "next/font/google"
+import { Inter } from "next/font/google"
 import "./globals.css"
 import GoogleAnalytics from '@/components/GoogleAnalytics'
 import { Analytics } from '@vercel/analytics/react'
-import { NavigationSidebar } from "@/components/navigation-sidebar"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -12,12 +11,6 @@ const inter = Inter({
   display: "swap",
 })
 
-const bebasNeue = Bebas_Neue({
-  weight: "400",
-  subsets: ["latin"],
-  variable: "--font-bebas-neue",
-  display: "swap",
-})
 
 export const metadata: Metadata = {
   title: "Tanisha Naik's Portfolio",
@@ -48,7 +41,7 @@ export const metadata: Metadata = {
     title: "Tanisha Naik's Portfolio",
     description: "Tanisha Naik's Portfolio - Product Design, UX/UI, Branding, & Web Development",
     images: ["/assets/centralpark.jpeg"],
-    creator: "@tanishanaik",
+    creator: "@rena1ssance9irl",
   },
   icons: {
     icon: [{ url: "/favicon.ico" }],
@@ -68,12 +61,8 @@ export default function RootLayout({
     <html lang="en">
       <GoogleAnalytics />
       <Analytics />
-      <body className={`${inter.variable} ${bebasNeue.variable} font-sans`}>
-        <NavigationSidebar />
+      <body className={`${inter.variable} font-sans`}>
         {children}
-        <footer className="w-full px-4 md:px-8 py-4 text-center">
-          <p className="text-xs text-[#aaaaaa]">&copy; {new Date().getFullYear()} Tanisha Naik</p>
-        </footer>
       </body>
     </html>
   )

@@ -1,11 +1,13 @@
 import type { Metadata } from "next"
-import AifaBrandCaseStudy from "@/components/aifa-case-study"
+import { CaseStudy, CASE_STUDIES } from "@/components/case-study"
+
+const data = CASE_STUDIES["aifa"]
 
 export const metadata: Metadata = {
-  title: "AiFA Labs Brand System — Tanisha Naik",
-  description: "Logo, LinkedIn carousels and campaign graphics for AiFA Labs.",
+  title: "aifa labs · case study · Tanisha Naik",
+  description: data.dek,
 }
 
-export default function AifaCaseStudyPage() {
-  return <AifaBrandCaseStudy backHref="/#aifa" />
+export default function Page() {
+  return <CaseStudy data={data} />
 }

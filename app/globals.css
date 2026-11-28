@@ -62,7 +62,10 @@
     @apply bg-background text-foreground;
   }
   h1, h2, h3, h4, h5, h6, b {
-    @apply font-serif;
+    @apply font-sans;
+  }
+  html {
+    scroll-behavior: smooth;
   }
 }
 

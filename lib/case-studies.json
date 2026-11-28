@@ -1,0 +1,1207 @@
+{
+ "infilla": {
+  "kicker": "01 · civic tech · ai search",
+  "title": "infilla",
+  "dek": "Redesigning AI-enhanced search for Infilla Forum, a Q&A platform city planners in NYC and SF use to find zoning answers. I led research and ideation over 13 weeks.",
+  "tags": "user research · ux design · ideation · prototyping",
+  "meta": [
+   [
+    "role",
+    "design lead, ideation"
+   ],
+   [
+    "timeline",
+    "13 weeks"
+   ],
+   [
+    "team",
+    "6 designers"
+   ],
+   [
+    "link",
+    "infilla.com ↗"
+   ]
+  ],
+  "hero": {
+   "type": "image",
+   "src": "/assets/site/featured-infilla.jpg",
+   "alt": "Presenting the Infilla project in San Francisco",
+   "caption": "Presenting the Infilla project in San Francisco",
+   "aspect": "16/9",
+   "fit": "cover",
+   "maxH": "640px",
+   "bg": "#f0f0f0",
+   "zoom": true
+  },
+  "blocks": [
+   {
+    "kind": "divider",
+    "word": "results",
+    "sub": "what shipped and how it tested"
+   },
+   {
+    "kind": "section",
+    "num": "01",
+    "title": "overview",
+    "paragraphs": [
+     "City planners use Infilla Forum to ask zoning questions and search past expert-reviewed answers. But 38.5% of searches were failing: users got zero results or got lost in 51+ irrelevant ones.",
+     "I led feature ideation with a 6-person team to explore how AI could help busy planners find answers quickly, with confidence in where they came from.",
+     "Forum runs in cities like NYC and San Francisco, so failed searches have real costs: duplicate questions, buried answers and time lost hunting for information that already exists."
+    ]
+   },
+   {
+    "kind": "stats"
+   },
+   {
+    "kind": "section",
+    "num": "02",
+    "title": "the solution",
+    "paragraphs": [
+     "We turned Forum’s keyword search into AI-enhanced search that puts transparency over automation. Semantic search catches keyword variations, filters are suggested from the query, and new Add Attachment and Add Address filters narrow results by context.",
+     "One view now pulls Forum posts, local code, state law and external documents. The standout was the side panel: click a result to see AI highlights, why it surfaced and a link to the source, without leaving the page."
+    ]
+   },
+   {
+    "kind": "grid",
+    "cols": 2,
+    "items": [
+     {
+      "type": "video",
+      "src": "/assets/site/inf_filters.mp4",
+      "alt": "Smart filter suggestions based on the search query",
+      "caption": "Smart filter suggestions based on the search query",
+      "aspect": "16/10",
+      "fit": "cover",
+      "bg": "#000000",
+      "poster": "/assets/site/inf_filters_poster.jpg",
+      "zoom": true
+     },
+     {
+      "type": "video",
+      "src": "/assets/site/inf_side.mp4",
+      "alt": "Side panel preview with AI-generated highlights",
+      "caption": "Side panel preview with AI-generated highlights",
+      "aspect": "16/10",
+      "fit": "cover",
+      "bg": "#000000",
+      "poster": "/assets/site/inf_side_poster.jpg",
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "quote",
+    "label": "urban zoning administrator, concept test",
+    "text": "“I like the side panel because I can see what’s in [the document] without committing to opening it.”",
+    "cite": null,
+    "big": false
+   },
+   {
+    "kind": "list",
+    "title": "trust signals",
+    "items": [
+     {
+      "text": "“Last updated” timestamps on all sources",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M12 7v5l3 2\"></path>"
+      },
+      "color": "#4ecdc4"
+     },
+     {
+      "text": "Expert review badges on verified Forum answers",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M12 3l2.4 1.8 3-.2.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3-.2L12 21l-2.4-1.8-3 .2-.9-2.9L3.3 14.7l1-2.8-1-2.8 2.4-1.8.9-2.9 3 .2z\"></path><path d=\"m9 12 2 2 4-4\"></path>"
+      },
+      "color": "#f256dc"
+     },
+     {
+      "text": "AI disclaimer: highlights are for discovery, not legal advice",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M12 11v5\"></path><path d=\"M12 8h.01\"></path>"
+      },
+      "color": "#a78bfa"
+     },
+     {
+      "text": "Every AI highlight links to its source text",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"></path><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"></path>"
+      },
+      "color": "#fbbf24"
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "num": "03",
+    "title": "validation & testing",
+    "paragraphs": [
+     "We tested an interactive Figma prototype with 5 planners in 30-minute sessions. The side panel got strong feedback. People search in different ways, so we kept multiple entry points, and early confusion about the new filters led us to add onboarding tooltips."
+    ]
+   },
+   {
+    "kind": "figure",
+    "media": {
+     "type": "image",
+     "src": "/assets/site/inf_onb.jpg",
+     "alt": "Onboarding tooltip for the Add Attachment filter",
+     "caption": "Onboarding tooltip for the Add Attachment filter",
+     "aspect": "785/316",
+     "fit": "contain",
+     "maxH": "640px",
+     "bg": "#f7f7f7",
+     "zoom": true
+    }
+   },
+   {
+    "kind": "list",
+    "title": "iterations we made",
+    "items": [
+     {
+      "text": "Added onboarding flow for new filter features",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M4 22V4\"></path><path d=\"M4 4h12l-2 4 2 4H4\"></path>"
+      },
+      "color": "#4ecdc4"
+     },
+     {
+      "text": "Added “why this appears” section in the side panel",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14\"></path><path d=\"M12 17h.01\"></path>"
+      },
+      "color": "#f256dc"
+     },
+     {
+      "text": "Added tooltips on hover for filter buttons",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"></path>"
+      },
+      "color": "#a78bfa"
+     },
+     {
+      "text": "Improved visual hierarchy in the side panel",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"m12 2 10 5-10 5L2 7z\"></path><path d=\"m2 12 10 5 10-5\"></path><path d=\"m2 17 10 5 10-5\"></path>"
+      },
+      "color": "#fbbf24"
+     },
+     {
+      "text": "Explored search bar layout variants to reduce clutter",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<circle cx=\"11\" cy=\"11\" r=\"7\"></circle><path d=\"m21 21-4.3-4.3\"></path>"
+      },
+      "color": "#4ade80"
+     }
+    ]
+   },
+   {
+    "kind": "divider",
+    "word": "process",
+    "sub": "how we got there"
+   },
+   {
+    "kind": "section",
+    "num": "04",
+    "title": "discovery & research",
+    "paragraphs": [
+     "We started with 2,455 search events from the SF Forum. 12% returned zero results because of keyword matching (hyphens, abbreviations, typos), and 26.5% returned too many to be useful.",
+     "We reviewed 10+ AI platforms, including ChatGPT, Gemini, Perplexity and NYC’s MyCity Chatbot. AI search is still new in civic spaces, so we borrowed patterns from adjacent products."
+    ]
+   },
+   {
+    "kind": "grid",
+    "cols": 2,
+    "items": [
+     {
+      "type": "image",
+      "src": "/assets/site/inf_comp.jpg",
+      "alt": "Competitive analysis of 10+ AI platforms",
+      "caption": "Competitive analysis of 10+ AI platforms",
+      "aspect": "4/3",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/inf_sketch.jpg",
+      "alt": "Early design sketches and concept exploration",
+      "caption": "Early design sketches and concept exploration",
+      "aspect": "4/3",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "num": "",
+    "title": "",
+    "paragraphs": [
+     "We surveyed planning professionals about AI and how they search, then ran 30-minute think-aloud concept tests with 5 planners."
+    ]
+   },
+   {
+    "kind": "quote",
+    "label": "key insight",
+    "text": "Planners don’t trust AI to interpret regulations. They want to read and verify the code themselves.",
+    "cite": null,
+    "big": true
+   },
+   {
+    "kind": "quote",
+    "label": "",
+    "text": "“I’ve run into situations at work where a member of the public shows me an AI generated answer that is incorrect, and explaining the issue/providing the correct information can be difficult. Permitting is already confusing for many people, and I’m concerned that any sort of generative AI responses might cause more confusion.”",
+    "cite": "survey respondent, planning professional",
+    "big": false
+   },
+   {
+    "kind": "section",
+    "num": "05",
+    "title": "the pivot",
+    "paragraphs": [
+     "We first assumed we’d build a chatbot that explains regulations in plain language. The survey and stakeholders said otherwise: planners verify citations themselves and want to trace each answer to the exact code.",
+     "So we pivoted to “invisible AI”. Instead of an interpreter up front, AI works behind the scenes, catching keyword variations, pulling sources together and writing quick highlights, while users stay in control of verification."
+    ]
+   },
+   {
+    "kind": "cards",
+    "cards": [
+     {
+      "color": "#4ecdc4",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle>"
+      },
+      "title": "transparency over automation",
+      "body": "AI improves search but doesn’t replace judgment. Always show sources and citations."
+     },
+     {
+      "color": "#f256dc",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z\"></path>"
+      },
+      "title": "guidance and support",
+      "body": "Support every level of tech literacy with clear entry points, and don’t force one way to search."
+     },
+     {
+      "color": "#a78bfa",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path><path d=\"m9 12 2 2 4-4\"></path>"
+      },
+      "title": "trust & safety",
+      "body": "AI can highlight, but it shouldn’t interpret legal nuance. Clear disclaimers, always linked to sources."
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "num": "06",
+    "title": "future ideas",
+    "paragraphs": [
+     "Ordering results by user role, flagging outdated code and a mobile version for use in the field."
+    ]
+   },
+   {
+    "kind": "columns",
+    "columns": [
+     {
+      "title": "team",
+      "items": [
+       "Tanisha Naik",
+       "Adrian Cardova",
+       "Job Llorente",
+       "Madhuri Sharma",
+       "Maria Elvina",
+       "Kristine Jiao"
+      ]
+     },
+     {
+      "title": "tools",
+      "items": [
+       "Figma",
+       "FigJam",
+       "Competitive analysis",
+       "Think-aloud concept testing",
+       "Crazy 8 sketching",
+       "Usability testing",
+       "Claude Code"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "next",
+    "label": "next project · 02",
+    "title": "aifa labs",
+    "href": "/case-studies/aifa"
+   }
+  ]
+ },
+ "aifa": {
+  "kicker": "02 · brand · campaign",
+  "title": "aifa labs",
+  "dek": "Brand and marketing design for AiFA Labs’ enterprise AI suite: the Cerebro mark in dark and light, LinkedIn carousel series for SASA, and event campaigns for the AI Summit New York and SAP Sapphire Madrid.",
+  "tags": "branding · visual design · social media · campaign",
+  "meta": [
+   [
+    "role",
+    "product designer"
+   ],
+   [
+    "company",
+    "AiFA Labs"
+   ],
+   [
+    "scope",
+    "logo, carousels, campaigns"
+   ],
+   [
+    "link",
+    "aifalabs.com ↗"
+   ]
+  ],
+  "hero": {
+   "type": "image",
+   "src": "/assets/site/aifa_logo_dark.jpg",
+   "alt": "Cerebro mark, dark",
+   "caption": "Cerebro mark, dark",
+   "aspect": "16/10",
+   "fit": "cover",
+   "maxH": "640px",
+   "bg": "#f0f0f0",
+   "zoom": true
+  },
+  "blocks": [
+   {
+    "kind": "section",
+    "num": "01",
+    "title": "cerebro mark",
+    "paragraphs": [
+     "The Cerebro mark, designed to sit on both dark and light surfaces across the product suite."
+    ]
+   },
+   {
+    "kind": "grid",
+    "cols": 2,
+    "items": [
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_logo_light.jpg",
+      "alt": "Light",
+      "caption": "Light",
+      "aspect": "16/10",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_logo_dark.jpg",
+      "alt": "Dark",
+      "caption": "Dark",
+      "aspect": "16/10",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "num": "02",
+    "title": "carousels",
+    "paragraphs": [
+     "LinkedIn carousels · 4 series, 28 frames. One series shown below."
+    ]
+   },
+   {
+    "kind": "grid",
+    "cols": 3,
+    "items": [
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_c0.jpg",
+      "alt": "Frame 01",
+      "caption": "Frame 01",
+      "aspect": "4/5",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_c1.jpg",
+      "alt": "Frame 02",
+      "caption": "Frame 02",
+      "aspect": "4/5",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_c2.jpg",
+      "alt": "Frame 03",
+      "caption": "Frame 03",
+      "aspect": "4/5",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_c3.jpg",
+      "alt": "Frame 04",
+      "caption": "Frame 04",
+      "aspect": "4/5",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_c4.jpg",
+      "alt": "Frame 05",
+      "caption": "Frame 05",
+      "aspect": "4/5",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_c5.jpg",
+      "alt": "Frame 06",
+      "caption": "Frame 06",
+      "aspect": "4/5",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "num": "03",
+    "title": "campaign",
+    "paragraphs": [
+     "Banner, feed and square formats for the SASA launch, AI Summit New York and SAP Sapphire Madrid."
+    ]
+   },
+   {
+    "kind": "figure",
+    "media": {
+     "type": "image",
+     "src": "/assets/site/aifa_sasa.jpg",
+     "alt": "SASA LinkedIn banner",
+     "caption": "SASA LinkedIn banner",
+     "aspect": "1584/396",
+     "fit": "contain",
+     "maxH": "640px",
+     "bg": "#f7f7f7",
+     "zoom": true
+    }
+   },
+   {
+    "kind": "grid",
+    "cols": 2,
+    "items": [
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_post1.jpg",
+      "alt": "AI Summit New York post",
+      "caption": "AI Summit New York post",
+      "aspect": "1200/627",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/aifa_post2.jpg",
+      "alt": "SAP Sapphire Madrid countdown post",
+      "caption": "SAP Sapphire Madrid countdown post",
+      "aspect": "1/1",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "next",
+    "label": "next project · 04",
+    "title": "titan universe",
+    "href": "/case-studies/titan-universe"
+   }
+  ]
+ },
+ "titan-universe": {
+  "kicker": "04 · web · marketing",
+  "title": "titan universe",
+  "dek": "College media website for Cal State University, Fullerton. Built using WordPress, HTML, CSS & JS, along with social media graphics for Instagram built in Canva & Figma.",
+  "tags": "wordpress · ux design · digital marketing · web dev · social media",
+  "meta": [
+   [
+    "role",
+    "digital content coordinator & chief website editor"
+   ],
+   [
+    "timeline",
+    "2023–2024"
+   ],
+   [
+    "org",
+    "Titan Communications"
+   ],
+   [
+    "link",
+    "titanuniverse.org ↗"
+   ]
+  ],
+  "hero": {
+   "type": "image",
+   "src": "/assets/site/tu_1.jpg",
+   "alt": "Titan Universe — landing",
+   "caption": "Titan Universe — landing",
+   "aspect": "16/9",
+   "fit": "cover",
+   "maxH": "640px",
+   "bg": "#f0f0f0",
+   "zoom": true
+  },
+  "blocks": [
+   {
+    "kind": "section",
+    "num": "01",
+    "title": "overview",
+    "paragraphs": [
+     "Titan Universe is Cal State Fullerton’s digital media hub, with multimedia content across news, entertainment, music, sports, and more.",
+     "It houses shows and programs produced by students — Titan TV, Titan Radio, OC News and others — giving students a platform to showcase their work and keep the campus informed and entertained."
+    ]
+   },
+   {
+    "kind": "figure",
+    "media": {
+     "type": "image",
+     "src": "/assets/site/tu_2.jpg",
+     "alt": "Landing features & widgets",
+     "caption": "Landing features & widgets",
+     "aspect": "16/9",
+     "fit": "contain",
+     "maxH": "640px",
+     "bg": "#f7f7f7",
+     "zoom": true
+    }
+   },
+   {
+    "kind": "section",
+    "num": "02",
+    "title": "design process",
+    "paragraphs": [
+     "To start the redesign, I examined pain points within the site, gathering responses from colleagues on visual, heuristic and efficiency changes that wouldn’t disrupt the site for other users. I narrowed the approach to three pain points."
+    ]
+   },
+   {
+    "kind": "cards",
+    "cards": [
+     {
+      "color": "#4ecdc4",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M12 3v18\"></path><path d=\"M5 21h14\"></path><path d=\"m3 13 3-7 3 7a3 3 0 0 1-6 0z\"></path><path d=\"m15 11 3-7 3 7a3 3 0 0 1-6 0z\"></path><path d=\"M6 6h12\"></path>"
+      },
+      "title": "visually unbalanced",
+      "body": "Heavy visual weight to the left from social icons, mixed color palettes, and whitespace that didn’t build hierarchy."
+     },
+     {
+      "color": "#f256dc",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<rect height=\"13\" rx=\"1\" width=\"13\" x=\"8\" y=\"8\"></rect><path d=\"M4 16V4a1 1 0 0 1 1-1h11\"></path>"
+      },
+      "title": "repetitive information",
+      "body": "Branch descriptions read like an about page, lots of text over visuals, and a header repeating the icon and name."
+     },
+     {
+      "color": "#a78bfa",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"m10 8 6 4-6 4z\"></path>"
+      },
+      "title": "lacking engagement",
+      "body": "Not enough cues, visuals or CTAs, and not enough clickable, playable media for the use case."
+     }
+    ]
+   },
+   {
+    "kind": "figure",
+    "media": {
+     "type": "image",
+     "src": "/assets/site/tu_old.jpg",
+     "alt": "Old landing page, in need of a revamp",
+     "caption": "Old landing page, in need of a revamp",
+     "aspect": "844/498",
+     "fit": "contain",
+     "maxH": "640px",
+     "bg": "#f7f7f7",
+     "zoom": true
+    }
+   },
+   {
+    "kind": "list",
+    "title": "changes made",
+    "items": [
+     {
+      "text": "Accessibility",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<circle cx=\"12\" cy=\"4.5\" r=\"1.5\"></circle><path d=\"M5 8h14\"></path><path d=\"M12 8v6\"></path><path d=\"m8 21 4-7 4 7\"></path>"
+      },
+      "color": "#4ecdc4"
+     },
+     {
+      "text": "Added visuals & graphics",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<rect height=\"18\" rx=\"1\" width=\"18\" x=\"3\" y=\"3\"></rect><circle cx=\"9\" cy=\"9\" r=\"2\"></circle><path d=\"m21 15-5-5L5 21\"></path>"
+      },
+      "color": "#f256dc"
+     },
+     {
+      "text": "New social media assets + design library on Canva",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<rect height=\"7\" width=\"7\" x=\"3\" y=\"3\"></rect><rect height=\"7\" width=\"7\" x=\"14\" y=\"3\"></rect><rect height=\"7\" width=\"7\" x=\"3\" y=\"14\"></rect><rect height=\"7\" width=\"7\" x=\"14\" y=\"14\"></rect>"
+      },
+      "color": "#a78bfa"
+     },
+     {
+      "text": "Clickable CTA content — new shows & content",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"m9 9 5 12 1.8-5.2L21 14z\"></path><path d=\"M7.2 2.2 8 5.1\"></path><path d=\"m5.1 8-2.9-.8\"></path><path d=\"M14 4.1 12 6\"></path><path d=\"m6 12-1.9 2\"></path>"
+      },
+      "color": "#fbbf24"
+     },
+     {
+      "text": "Organized navigation bar",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M4 6h16\"></path><path d=\"M4 12h16\"></path><path d=\"M4 18h16\"></path>"
+      },
+      "color": "#4ade80"
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "cols": 3,
+    "items": [
+     {
+      "type": "image",
+      "src": "/assets/site/tu_gallery.jpg",
+      "alt": "Gallery page",
+      "caption": "Gallery page",
+      "aspect": "513/449",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/tu_mid2.jpg",
+      "alt": "Carousel with recent BTS images",
+      "caption": "Carousel with recent BTS images",
+      "aspect": "513/449",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/tu_home.jpg",
+      "alt": "Revamped landing",
+      "caption": "Revamped landing",
+      "aspect": "513/449",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "title": "future ideas",
+    "items": [
+     {
+      "text": "Feature articles and interactivity on the home page",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M4 4h12v16H6a2 2 0 0 1-2-2z\"></path><path d=\"M16 8h4v10a2 2 0 0 1-4 0\"></path><path d=\"M8 8h4\"></path><path d=\"M8 12h4\"></path>"
+      },
+      "color": "#4ecdc4"
+     },
+     {
+      "text": "Ad space to promote student films, podcasts, art and shows",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<path d=\"M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z\"></path><path d=\"M16 9a3 3 0 0 1 0 6\"></path><path d=\"M19 6a7 7 0 0 1 0 12\"></path>"
+      },
+      "color": "#f256dc"
+     },
+     {
+      "text": "Humans of Titan Comms — real stories from the team",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<circle cx=\"9\" cy=\"8\" r=\"3\"></circle><path d=\"M3 20a6 6 0 0 1 12 0\"></path><circle cx=\"17\" cy=\"9\" r=\"2.5\"></circle><path d=\"M16 20h5a5 5 0 0 0-6.5-4.8\"></path>"
+      },
+      "color": "#a78bfa"
+     },
+     {
+      "text": "Notion for more collaborative workflows",
+      "icon": {
+       "viewBox": "0 0 24 24",
+       "paths": "<rect height=\"18\" rx=\"1\" width=\"16\" x=\"4\" y=\"3\"></rect><path d=\"M8 8h8\"></path><path d=\"M8 12h8\"></path><path d=\"M8 16h5\"></path>"
+      },
+      "color": "#fbbf24"
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "num": "03",
+    "title": "what i learned",
+    "paragraphs": [
+     "Time management and posting consistently, WordPress mechanics, and how users can efficiently navigate a site — plus monitoring engagement across social and site analytics."
+    ]
+   },
+   {
+    "kind": "figure",
+    "media": {
+     "type": "image",
+     "src": "/assets/site/tu_flyer.jpg",
+     "alt": "Social and print assets",
+     "caption": "Social and print assets",
+     "aspect": "1600/555",
+     "fit": "contain",
+     "maxH": "640px",
+     "bg": "#f7f7f7",
+     "zoom": true
+    }
+   },
+   {
+    "kind": "columns",
+    "columns": [
+     {
+      "title": "skills",
+      "items": [
+       "WordPress",
+       "Canva",
+       "Instagram",
+       "YouTube Studio",
+       "Figma",
+       "Task delegation"
+      ]
+     },
+     {
+      "title": "tools",
+      "items": [
+       "HTML5",
+       "CSS3",
+       "JavaScript",
+       "PHP",
+       "Adobe Illustrator",
+       "Adobe InDesign",
+       "CapCut"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "next",
+    "label": "next project · 05",
+    "title": "acm — associated works",
+    "href": "/case-studies/ACM"
+   }
+  ]
+ },
+ "ACM": {
+  "kicker": "05 · design · workshops",
+  "title": "acm — associated works",
+  "dek": "Creatively engineered and demonstrated concepts for the largest tech club at Cal State University, Fullerton. Designed apps, flyers, websites and graphics, and hosted workshops on design and technology.",
+  "tags": "ux design · graphic design · web dev",
+  "meta": [
+   [
+    "role",
+    "design team lead"
+   ],
+   [
+    "timeline",
+    "2022–2025"
+   ],
+   [
+    "audience",
+    "30+ students per workshop"
+   ],
+   [
+    "link",
+    "acmcsuf.com ↗"
+   ]
+  ],
+  "hero": {
+   "type": "image",
+   "src": "/assets/site/acm_pres2.jpg",
+   "alt": "Creative coding workshop",
+   "caption": "Creative coding workshop",
+   "aspect": "16/9",
+   "fit": "cover",
+   "maxH": "640px",
+   "bg": "#f0f0f0",
+   "zoom": true
+  },
+  "blocks": [
+   {
+    "kind": "section",
+    "num": "01",
+    "title": "club overview",
+    "paragraphs": [
+     "At Cal State Fullerton, ACM (Association for Computing Machinery) is a community fostering innovation, collaboration and inclusivity in technology — building future industry leaders through free workshops, social events and guest speakers.",
+     "ACM consists of five pillars: Design, Algorithms, Development, NodeBuds and General, so members can explore which pathway fits their interests and career goals."
+    ]
+   },
+   {
+    "kind": "figure",
+    "media": {
+     "type": "image",
+     "src": "/assets/site/acm_pres1.jpg",
+     "alt": "Presenting the Figma Basics workshop",
+     "caption": "Presenting the Figma Basics workshop",
+     "aspect": "1290/963",
+     "fit": "contain",
+     "maxH": "640px",
+     "bg": "#f7f7f7",
+     "zoom": true
+    }
+   },
+   {
+    "kind": "section",
+    "num": "02",
+    "title": "personal contribution",
+    "paragraphs": [
+     "Starting in 2022, I joined design workshops and learned 3D modeling in Spline, UX design and design trends, then applied as a Design Officer to contribute to the curriculum.",
+     "As Design Team Lead since 2023, I deliver design and front-end workshops to audiences of 30+ students — creating content on UI/UX principles, prototyping in Figma, and planning curriculum across visual design and front-end development."
+    ]
+   },
+   {
+    "kind": "figure",
+    "media": {
+     "type": "image",
+     "src": "/assets/site/acm_vinyl.jpg",
+     "alt": "100 Days of Design — vinyl e-commerce storefront",
+     "caption": "100 Days of Design — vinyl e-commerce storefront",
+     "aspect": "1600/1056",
+     "fit": "contain",
+     "maxH": "640px",
+     "bg": "#f7f7f7",
+     "zoom": true
+    }
+   },
+   {
+    "kind": "section",
+    "num": "03",
+    "title": "workshops & activities",
+    "paragraphs": [
+     "Workshops included Intro to CSS, Creative Coding, Redesigning Favorite Websites, Drafting UX Case Studies, Figma Basics, and How to Win a Designathon — plus mini portfolio competitions, guest speaker Q&As, and online designathons with FullyBeyond."
+    ]
+   },
+   {
+    "kind": "grid",
+    "cols": 3,
+    "items": [
+     {
+      "type": "image",
+      "src": "/assets/site/acm_nw1.jpg",
+      "alt": "NatureWonders example hero",
+      "caption": "NatureWonders example hero",
+      "aspect": "3/2",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/acm_nti1.jpg",
+      "alt": "NovaTech Innovations example hero",
+      "caption": "NovaTech Innovations example hero",
+      "aspect": "3/2",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/acm_bisou.jpg",
+      "alt": "100 Days of Design — Bisou hero",
+      "caption": "100 Days of Design — Bisou hero",
+      "aspect": "3/2",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "columns",
+    "columns": [
+     {
+      "title": "workshops",
+      "items": [
+       "Intro to CSS",
+       "Creative Coding",
+       "Figma Basics",
+       "Drafting UX Case Studies",
+       "How to Win a Designathon"
+      ]
+     },
+     {
+      "title": "tools",
+      "items": [
+       "HTML5",
+       "CSS3",
+       "JavaScript",
+       "Figma",
+       "Google Suite",
+       "Presentation & public speaking"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "next",
+    "label": "next project · 06",
+    "title": "memorybox",
+    "href": "/case-studies/memory-box"
+   }
+  ]
+ },
+ "memory-box": {
+  "kicker": "06 · product · designathon",
+  "title": "memorybox",
+  "dek": "Web project designed in Figma for the Code&Crush Designathon (presented by CSUF Society of Women Engineers), placing 3rd. Reimagining means of preserving love, virtually.",
+  "tags": "ux design",
+  "meta": [
+   [
+    "result",
+    "3rd place"
+   ],
+   [
+    "timeline",
+    "3 hours"
+   ],
+   [
+    "team",
+    "Tanisha Naik, Yulie L."
+   ],
+   [
+    "event",
+    "Code&Crush Designathon"
+   ]
+  ],
+  "hero": {
+   "type": "image",
+   "src": "/assets/site/mb_1.jpg",
+   "alt": "MemoryBox screens",
+   "caption": "MemoryBox screens",
+   "aspect": "16/9",
+   "fit": "cover",
+   "maxH": "640px",
+   "bg": "#f0f0f0",
+   "zoom": true
+  },
+  "blocks": [
+   {
+    "kind": "section",
+    "num": "01",
+    "title": "the prompt",
+    "paragraphs": [
+     "Design a digital experience that celebrates the spirit of White Day (March 14), as a website or mobile app, focused on a unique experience that captures the essence of love and connection."
+    ]
+   },
+   {
+    "kind": "figure",
+    "media": {
+     "type": "image",
+     "src": "/assets/site/featured-memorybox.jpg",
+     "alt": "MemoryBox mockup",
+     "caption": "MemoryBox mockup",
+     "aspect": "1/1",
+     "fit": "contain",
+     "maxH": "640px",
+     "bg": "#f7f7f7",
+     "zoom": true
+    }
+   },
+   {
+    "kind": "section",
+    "num": "02",
+    "title": "overview",
+    "paragraphs": [
+     "This digital time capsule addresses the problem of preserving personal memories so they can be easily accessed and shared over time. Meaningful moments, stories and connections can be lost as technology and life evolve.",
+     "MemoryBox keeps them safe and accessible to future generations — a lasting archive that keeps memories connected to the people who matter most."
+    ]
+   },
+   {
+    "kind": "section",
+    "num": "03",
+    "title": "discovery & research",
+    "paragraphs": [
+     "I surveyed close friends with one question: when you think of love, what do you think of? Physical mementos hold emotional value but deteriorate or get lost, while digital solutions often lack emotional depth. MemoryBox bridges that gap."
+    ]
+   },
+   {
+    "kind": "grid",
+    "cols": 3,
+    "items": [
+     {
+      "type": "image",
+      "src": "/assets/site/mb_res1.jpg",
+      "alt": "Research 01",
+      "caption": "Research 01",
+      "aspect": "1290/1088",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/mb_res2.jpg",
+      "alt": "Research 02",
+      "caption": "Research 02",
+      "aspect": "1290/1088",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     },
+     {
+      "type": "image",
+      "src": "/assets/site/mb_res3.jpg",
+      "alt": "Research 03",
+      "caption": "Research 03",
+      "aspect": "1290/1088",
+      "fit": "cover",
+      "bg": "#f0f0f0",
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "num": "04",
+    "title": "design process",
+    "paragraphs": [
+     "Users create personalized digital time capsules for specific relationships, platonic or romantic. The interface prioritizes simplicity and emotional resonance with soft colors, intuitive navigation, and animations that evoke nostalgia. Each capsule holds photos, messages and stickers."
+    ]
+   },
+   {
+    "kind": "figure",
+    "media": {
+     "type": "image",
+     "src": "/assets/site/mb_f4.jpg",
+     "alt": "MemoryBox interface",
+     "caption": "MemoryBox interface",
+     "aspect": "2/1",
+     "fit": "contain",
+     "maxH": "640px",
+     "bg": "#f7f7f7",
+     "zoom": true
+    }
+   },
+   {
+    "kind": "grid",
+    "cols": 3,
+    "items": [
+     {
+      "type": "video",
+      "src": "/assets/site/mb_v1.mp4",
+      "alt": "feature 01 — menu & home",
+      "caption": "feature 01 — menu & home",
+      "aspect": "16/10",
+      "fit": "cover",
+      "bg": "#000000",
+      "poster": "/assets/site/mb_v1_poster.jpg",
+      "zoom": true
+     },
+     {
+      "type": "video",
+      "src": "/assets/site/mb_v2.mp4",
+      "alt": "feature 02 — mailbox",
+      "caption": "feature 02 — mailbox",
+      "aspect": "16/10",
+      "fit": "cover",
+      "bg": "#000000",
+      "poster": "/assets/site/mb_v2_poster.jpg",
+      "zoom": true
+     },
+     {
+      "type": "video",
+      "src": "/assets/site/mb_v3.mp4",
+      "alt": "feature 03 — find loved ones",
+      "caption": "feature 03 — find loved ones",
+      "aspect": "16/10",
+      "fit": "cover",
+      "bg": "#000000",
+      "poster": "/assets/site/mb_v3_poster.jpg",
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "section",
+    "num": "05",
+    "title": "what i learned",
+    "paragraphs": [
+     "This project reinforced the importance of emotional design and how technology can preserve human connections. Building a full project in 3 hours taught us to prioritize the main concept over details that can be refined later."
+    ]
+   },
+   {
+    "kind": "columns",
+    "columns": [
+     {
+      "title": "future ideas",
+      "items": [
+       "Sending songs, videos and milestone markers on dates",
+       "Collaborative capsules for shared memories",
+       "Location-based memory triggers"
+      ]
+     },
+     {
+      "title": "tools",
+      "items": [
+       "Figma",
+       "Presentation & public speaking"
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "next",
+    "label": "next project · 01",
+    "title": "infilla",
+    "href": "/case-studies/infilla"
+   }
+  ]
+ }
+}
