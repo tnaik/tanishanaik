@@ -1,11 +1,17 @@
 import type { Metadata } from "next"
-import AifaBrandCaseStudy from "@/components/aifa-case-study"
+import { CaseStudy, CASE_STUDIES } from "@/components/case-study"
+
+const data = CASE_STUDIES["aifa"]
+const image = data.hero?.type === "image" ? [{ url: data.hero.src, alt: data.hero.alt }] : undefined
 
 export const metadata: Metadata = {
-  title: "AiFA Labs Brand System — Tanisha Naik",
-  description: "Logo, LinkedIn carousels and campaign graphics for AiFA Labs.",
+  title: "aifa labs · case study",
+  description: data.dek,
+  alternates: { canonical: "/case-studies/aifa" },
+  openGraph: { type: "article", url: "/case-studies/aifa", title: "aifa labs · case study · Tanisha Naik", description: data.dek, images: image },
+  twitter: { card: "summary_large_image", title: "aifa labs · case study · Tanisha Naik", description: data.dek, images: image },
 }
 
-export default function AifaCaseStudyPage() {
-  return <AifaBrandCaseStudy backHref="/#aifa" />
+export default function Page() {
+  return <CaseStudy data={data} />
 }
