@@ -1,3 +1,4 @@
+export const SITE_URL = "https://tanishanaik.com"
 export const RESUME_URL = "/NaikTanishaResume_.pdf"
 export const LINKEDIN_URL = "https://www.linkedin.com/in/tanishanaik/"
 export const X_URL = "https://x.com/rena1ssance9irl"

@@ -6,8 +6,11 @@ import { EmailLink } from "@/components/site/email-link"
 import { LINKEDIN_URL, RESUME_URL, X_URL } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "About · Tanisha Naik",
-  description: "Tanisha Naik is a design engineer & tech artist based in NYC.",
+  title: "About",
+  description:
+    "Tanisha Naik is a design engineer & tech artist based in NYC. Design at TrueMarkets, building toliveby studio, previously AiFA Labs and Infilla.",
+  alternates: { canonical: "/about" },
+  openGraph: { type: "profile", url: "/about", title: "About · Tanisha Naik", images: [{ url: "/assets/site/portrait.jpg", alt: "Portrait of Tanisha Naik" }] },
 }
 
 const EXPERIENCE = [

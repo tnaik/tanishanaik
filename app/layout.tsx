@@ -4,6 +4,7 @@ import { Inter } from "next/font/google"
 import "./globals.css"
 import GoogleAnalytics from '@/components/GoogleAnalytics'
 import { Analytics } from '@vercel/analytics/react'
+import { LINKEDIN_URL, SITE_URL, X_URL } from "@/lib/site"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -12,35 +13,45 @@ const inter = Inter({
 })
 
 
+const DESCRIPTION =
+  "Tanisha Naik is a design engineer & tech artist in NYC, designing for product and growth at early stage startups. Design @ TrueMarkets, building toliveby studio."
+
 export const metadata: Metadata = {
-  title: "Tanisha Naik's Portfolio",
-  description: "Showcasing UX Design & Graphic Work for Web, App, & More.",
-  metadataBase: new URL("https://ilikepapaya.vercel.app"),
-  keywords: ["UX Design", "Web Development", "Portfolio", "Branding", "Tanisha Naik"],
-  authors: [{ name: "Tanisha Naik" }],
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Tanisha Naik · design engineer & tech artist",
+    template: "%s · Tanisha Naik",
+  },
+  description: DESCRIPTION,
+  applicationName: "Tanisha Naik",
+  keywords: [
+    "Tanisha Naik",
+    "design engineer",
+    "product designer",
+    "tech artist",
+    "creative technologist",
+    "UX design",
+    "AI interface design",
+    "civic tech",
+    "portfolio",
+    "NYC",
+  ],
+  authors: [{ name: "Tanisha Naik", url: SITE_URL }],
   creator: "Tanisha Naik",
   publisher: "Tanisha Naik",
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Tanisha Naik's Portfolio",
-    description: "Showcasing Product Design, UX/UI & Branding for Web, App, & Digital Products.",
     type: "website",
-    url: "https://ilikepapaya.vercel.app",
-    siteName: "ilikepapaya",
+    url: "/",
+    siteName: "Tanisha Naik",
     locale: "en_US",
-    images: [
-      {
-        url: "/assets/centralpark.jpeg",
-        width: 1200,
-        height: 630,
-        alt: "Tanisha Naik's Portfolio - Product Design, UX/UI, Branding, & Web Development",
-      },
-    ],
+    title: "Tanisha Naik · design engineer & tech artist",
+    description: DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tanisha Naik's Portfolio",
-    description: "Tanisha Naik's Portfolio - Product Design, UX/UI, Branding, & Web Development",
-    images: ["/assets/centralpark.jpeg"],
+    title: "Tanisha Naik · design engineer & tech artist",
+    description: DESCRIPTION,
     creator: "@rena1ssance9irl",
   },
   icons: {
@@ -62,6 +73,23 @@ export default function RootLayout({
       <GoogleAnalytics />
       <Analytics />
       <body className={`${inter.variable} font-sans`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Person",
+              name: "Tanisha Naik",
+              url: SITE_URL,
+              image: `${SITE_URL}/assets/site/portrait.jpg`,
+              jobTitle: "Design Engineer",
+              description: DESCRIPTION,
+              address: { "@type": "PostalAddress", addressLocality: "New York", addressRegion: "NY", addressCountry: "US" },
+              alumniOf: { "@type": "CollegeOrUniversity", name: "California State University, Fullerton" },
+              sameAs: [LINKEDIN_URL, X_URL],
+            }),
+          }}
+        />
         {children}
       </body>
     </html>
