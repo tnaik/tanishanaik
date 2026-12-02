@@ -37,7 +37,7 @@ export default function About() {
           <Link href="/" className="hidden w-fit items-center gap-1 text-[#737373] hover:text-[#111] md:inline-flex"><Arrow kind="left" />back home</Link>
           <h1 className="m-0 text-[48px] leading-[48px] font-semibold tracking-[-.055em] md:text-[88px] md:leading-[88px]">about</h1>
           <p className="m-0 text-[24px] leading-8 tracking-[-.02em] text-[#9a9a9a] md:text-[36px] md:leading-[44px] md:tracking-[-.025em]">
-            <span className="text-[#111]">tanisha naik</span> is a design engineer &amp; tech artist based in <span className="text-[#111]">NYC</span>, bridging
+            <span className="text-[#111]">tanisha naik</span> is a design engineer &amp; tech artist based in <span className="text-[#111]">nyc</span>, bridging
             creative and technical skills to craft intentional digital experiences.
           </p>
           <p className="m-0 max-w-[680px] text-[15px] leading-6 text-[#333] md:text-[17px] md:leading-7">
