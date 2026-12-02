@@ -203,6 +203,11 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
               </h2>
             )}
             <div className="flex flex-col gap-4 md:gap-5">
+              {b.lede && (
+                <p className="m-0 text-[20px] leading-[26px] font-semibold tracking-[-.025em] text-[#111] md:text-[28px] md:leading-[34px] md:tracking-[-.03em]">
+                  {b.lede}
+                </p>
+              )}
               {b.paragraphs.map((t, i) => (
                 <P key={i}>{t}</P>
               ))}
