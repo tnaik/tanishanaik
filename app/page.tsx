@@ -23,16 +23,16 @@ export default function Home() {
 
       <section
         id="about"
-        className="flex flex-col gap-5 px-5 pt-10 pb-12 md:flex-row-reverse md:items-start md:justify-between md:gap-10 md:px-6 md:pt-24 md:pb-16 lg:pt-[120px] lg:pb-[72px]"
+        className="flex flex-col gap-5 px-5 pt-10 pb-12 md:items-start md:gap-8 md:px-6 md:pt-24 md:pb-16 lg:pt-[120px] lg:pb-[72px]"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/assets/site/portrait.jpg"
           alt="Portrait of Tanisha Naik"
-          className="block h-40 w-32 flex-none object-cover md:mt-[9px] md:h-[217px] md:w-[200px] lg:h-[293px] lg:w-[270px]"
+          className="block h-40 w-32 flex-none object-cover md:h-[217px] md:w-[200px] lg:h-[293px] lg:w-[270px]"
           style={{ objectPosition: "50% 35%" }}
         />
-        <div className="flex min-w-0 max-w-[760px] flex-col gap-5 md:flex-1">
+        <div className="flex min-w-0 max-w-[760px] flex-col gap-5">
           <h1 className="m-0 text-[26px] leading-8 font-normal tracking-[-.025em] text-[#9a9a9a] md:text-[30px] md:leading-[38px] lg:text-[36px] lg:leading-[44px]">
             <span className="text-[#111]">tanisha naik</span> is a design engineer &amp; tech artist, currently designing for product and growth at{" "}
             <span className="text-[#111]">early stage startups.</span>
