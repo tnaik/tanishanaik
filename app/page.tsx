@@ -40,9 +40,8 @@ export default function Home() {
           <p className="m-0 text-[26px] leading-8 tracking-[-.025em] text-[#9a9a9a] md:text-[30px] md:leading-[38px] lg:text-[36px] lg:leading-[44px]">
             design @ <span className="text-[#111]">truemarkets</span> and building{" "}
             <a href="https://toliveby.studio" target="_blank" rel="noopener" className="text-[#111] hover:opacity-70">
-              toliveby studio
+              toliveby studio.
             </a>
-            .
           </p>
           <div className="mt-1 grid grid-cols-2 gap-2 md:mt-2 md:flex">
             <Cta href="#work" variant="solid" arrow="down">see work</Cta>
