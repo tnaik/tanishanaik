@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/site/site-header"
 import { SiteFooter } from "@/components/site/site-footer"
 import { HomeFeatured } from "@/components/site/home-featured"
 import { PROJECTS } from "@/lib/site"
+import { Arrow, Cta, HoverArrow } from "@/components/site/cta"
 
 const EASE = "[transition-timing-function:cubic-bezier(.2,.7,.2,1)]"
 
@@ -43,13 +44,9 @@ export default function Home() {
             </a>
             .
           </p>
-          <div className="mt-1 flex gap-2 md:mt-2">
-            <a href="#work" className="flex-1 bg-[#111] px-3 py-[13px] text-center font-medium text-white hover:opacity-80 md:flex-none md:py-2">
-              see work
-            </a>
-            <a href="#contact" className="flex-1 border border-[#111] px-3 py-3 text-center font-medium hover:opacity-70 md:flex-none md:py-[7px]">
-              contact
-            </a>
+          <div className="mt-1 grid grid-cols-2 gap-2 md:mt-2 md:flex">
+            <Cta href="#work" variant="solid" arrow="down">see work</Cta>
+            <Cta href="#contact" arrow="down">contact</Cta>
           </div>
         </div>
       </section>
@@ -76,13 +73,9 @@ export default function Home() {
             research and ideation for a 13-week project helping planners find zoning answers faster.
           </p>
           <span className="text-[#737373]">user research · ux design · ideation · prototyping</span>
-          <div className="mt-1 flex gap-2">
-            <Link href="/case-studies/infilla" className="flex-1 bg-[#111] px-3 py-[13px] text-center font-medium text-white hover:opacity-80 md:flex-none md:py-2">
-              case study
-            </Link>
-            <a href="https://www.infilla.com" target="_blank" rel="noopener" className="group flex-1 border border-[#111] px-3 py-3 text-center font-medium md:flex-none md:py-[7px]">
-              site<span className="inline-block w-0 overflow-hidden opacity-0 transition-all duration-200 group-hover:w-4 group-hover:opacity-100"> ↗</span>
-            </a>
+          <div className="mt-1 grid grid-cols-2 gap-2 md:flex">
+            <Cta href="/case-studies/infilla" variant="solid">case study</Cta>
+            <Cta href="https://www.infilla.com" arrow="up-right" external>site</Cta>
           </div>
         </div>
       </article>
@@ -108,10 +101,10 @@ export default function Home() {
               </span>
               <span className="text-[12px] leading-4 text-[#737373] md:min-w-0 md:text-[13px] md:leading-[18px]">{p.kind}</span>
             </span>
-            <span aria-hidden="true" className="flex-none text-[#737373] md:hidden">→</span>
-            <span className="hidden flex-none whitespace-pre text-right text-[#737373] md:inline md:group-hover:text-[#111]">
+            <span className="flex-none text-[#737373] md:hidden"><Arrow kind={p.external ? "up-right" : "right"} size={16} /></span>
+            <span className="hidden flex-none items-center justify-end text-[#737373] md:inline-flex md:group-hover:text-[#111]">
               {p.link}
-              <span className="opacity-0 transition-opacity duration-200 group-hover:opacity-100">{p.external ? "  ↗" : "  →"}</span>
+              <HoverArrow kind={p.external ? "up-right" : "right"} />
             </span>
           </Link>
         ))}

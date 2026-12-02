@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { useState } from "react"
 import { Lightbox } from "./lightbox"
+import { Arrow } from "./cta"
 import { FEATURED, OVERLAYS, type OverlayKey } from "@/lib/site"
 
 const EASE = "cubic-bezier(.2,.7,.2,1)"
@@ -46,7 +47,7 @@ export function HomeFeatured() {
                 <span className="font-medium">{f.title}</span>
                 <span className={on ? "text-[#111]" : "text-[#737373]"}>
                   <span className="md:hidden">{f.caption}</span>
-                  <span className="hidden md:inline">{on ? "view →" : f.caption}</span>
+                  <span className="hidden items-center gap-1 md:inline-flex">{on ? <>view<Arrow /></> : f.caption}</span>
                 </span>
               </span>
             </>

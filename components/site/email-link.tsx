@@ -7,7 +7,7 @@ import { useState, type MouseEvent, type ReactNode } from "react"
 const PARTS = ["tanishapnaik", "gmail", "com"]
 const address = () => `${PARTS[0]}@${PARTS[1]}.${PARTS[2]}`
 
-export function EmailLink({ className, label = "email" }: { className?: string; label?: ReactNode }) {
+export function EmailLink({ className, label = "email", after }: { className?: string; label?: ReactNode; after?: ReactNode }) {
   const [state, setState] = useState<"idle" | "shown" | "copied">("idle")
 
   const onClick = (e: MouseEvent<HTMLAnchorElement>) => {
@@ -24,7 +24,8 @@ export function EmailLink({ className, label = "email" }: { className?: string; 
 
   return (
     <a href="#contact" onClick={onClick} className={className}>
-      {state === "idle" ? label : `${state === "copied" ? "copied · " : ""}${address()}`}
+      <span>{state === "idle" ? label : `${state === "copied" ? "copied · " : ""}${address()}`}</span>
+      {after}
     </a>
   )
 }

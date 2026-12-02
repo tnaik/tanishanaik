@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react"
 import { SiteHeader } from "@/components/site/site-header"
 import { SiteFooter } from "@/components/site/site-footer"
 import { Lightbox, type LightboxItem } from "@/components/site/lightbox"
+import { Arrow } from "@/components/site/cta"
 import type { Block, CaseStudyData, Icon, Media } from "./types"
 
 const TEAL = "#4ecdc4"
@@ -313,7 +314,7 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
               <span className="text-[#737373]">{b.label}</span>
               <span className="text-[32px] leading-8 font-semibold tracking-[-.05em] md:text-[56px] md:leading-[56px]">{b.title}</span>
             </span>
-            <span className="text-[24px] leading-8 md:text-[32px] md:leading-10">→</span>
+            <span className="flex-none pb-1"><span className="md:hidden"><Arrow size={28} /></span><span className="hidden md:block"><Arrow size={40} /></span></span>
           </Link>
         )
     }
@@ -323,7 +324,7 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
     <div className="bg-white text-[13px] leading-[18px] text-[#111]">
       <SiteHeader />
       <section className="flex flex-col gap-4 px-5 pt-10 pb-8 md:gap-6 md:px-6 md:pt-[72px] md:pb-12">
-        <Link href="/#projects" className="hidden text-[#737373] hover:opacity-70 md:block">← back to projects</Link>
+        <Link href="/#projects" className="hidden w-fit items-center gap-1 text-[#737373] hover:text-[#111] md:inline-flex"><Arrow kind="left" />back to projects</Link>
         <span className="text-[#737373]">{data.kicker}</span>
         <h1 className="m-0 text-[48px] leading-[48px] font-semibold tracking-[-.055em] md:text-[88px] md:leading-[88px]">{data.title}</h1>
         <p className="m-0 max-w-[880px] text-[19px] leading-[26px] tracking-[-.015em] text-[#595959] md:text-[26px] md:leading-[34px] md:tracking-[-.02em]">{data.dek}</p>
@@ -335,7 +336,10 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
               <div key={label} className="flex flex-col gap-1">
                 <span className="text-[#737373]">{label}</span>
                 {href ? (
-                  <a href={href} target="_blank" rel="noopener" className="hover:opacity-70">{value}</a>
+                  <a href={href} target="_blank" rel="noopener" className="inline-flex w-fit items-center gap-1 hover:opacity-70">
+                    {value.replace(/\s*↗$/, "")}
+                    <Arrow kind="up-right" size={13} />
+                  </a>
                 ) : (
                   <span>{value}</span>
                 )}

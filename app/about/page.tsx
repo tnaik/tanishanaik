@@ -1,9 +1,8 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { SiteHeader } from "@/components/site/site-header"
-import { SiteFooter } from "@/components/site/site-footer"
-import { EmailLink } from "@/components/site/email-link"
-import { LINKEDIN_URL, RESUME_URL, X_URL } from "@/lib/site"
+import { ContactButtons, SiteFooter } from "@/components/site/site-footer"
+import { Arrow } from "@/components/site/cta"
 
 export const metadata: Metadata = {
   title: "About",
@@ -22,8 +21,6 @@ const EXPERIENCE = [
   { org: "Titan Universe", role: "Digital Content Coordinator & Chief Website Editor", date: "2023–2024" },
 ]
 
-const btn = "border border-[#111] px-3 py-3 md:py-[7px] text-center font-medium hover:opacity-70"
-
 export default function About() {
   return (
     <div className="bg-white text-[13px] leading-[18px] text-[#111]">
@@ -37,27 +34,20 @@ export default function About() {
           style={{ objectPosition: "50% 35%" }}
         />
         <div className="flex max-w-[820px] flex-col gap-5 md:flex-[1_1_560px] md:gap-6">
-          <Link href="/" className="hidden text-[#737373] hover:opacity-70 md:block">← back home</Link>
+          <Link href="/" className="hidden w-fit items-center gap-1 text-[#737373] hover:text-[#111] md:inline-flex"><Arrow kind="left" />back home</Link>
           <h1 className="m-0 text-[48px] leading-[48px] font-semibold tracking-[-.055em] md:text-[88px] md:leading-[88px]">about</h1>
           <p className="m-0 text-[24px] leading-8 tracking-[-.02em] text-[#9a9a9a] md:text-[36px] md:leading-[44px] md:tracking-[-.025em]">
             <span className="text-[#111]">tanisha naik</span> is a design engineer &amp; tech artist based in <span className="text-[#111]">NYC</span>, bridging
             creative and technical skills to craft intentional digital experiences.
           </p>
           <p className="m-0 max-w-[680px] text-[15px] leading-6 text-[#333] md:text-[17px] md:leading-7">
-            Currently design at TrueMarkets and building toliveby studio. Before that, I spent three years designing AI systems for enterprise at AiFA Labs.
-            Led ideation on an AI research tool for civic tech at Infilla. I got my start in TV &amp; radio, producing social content and exploring creative
-            code for live music events. I studied computer science at Cal State Fullerton and hosted workshops &amp; designathons to get students into art,
-            design &amp; code.
+            She designs at TrueMarkets and is building toliveby studio. Before that, she spent three years designing AI systems for enterprise at
+            AiFA Labs and led ideation on an AI research tool for civic tech at Infilla. She got her start in TV &amp; radio, producing social content and
+            exploring creative code for live music events. She studied computer science at Cal State Fullerton and hosted workshops &amp; designathons to get
+            students into art, design &amp; code.
           </p>
-          <p className="m-0 text-[15px] leading-6 text-[#333] md:text-[17px] md:leading-7">Let’s chat about building meaningful digital experiences.</p>
-          <div className="grid grid-cols-2 gap-2 md:flex">
-            <a href={RESUME_URL} target="_blank" rel="noopener" className="bg-[#111] px-3 py-[13px] text-center font-medium text-white hover:opacity-80 md:py-2">
-              resume
-            </a>
-            <EmailLink className={btn} />
-            <a href={LINKEDIN_URL} target="_blank" rel="noopener" className={btn}>linkedin</a>
-            <a href={X_URL} target="_blank" rel="noopener" className={btn}>x</a>
-          </div>
+          <p className="m-0 text-[15px] leading-6 text-[#333] md:text-[17px] md:leading-7">Reach out to chat about building meaningful digital experiences.</p>
+          <ContactButtons />
         </div>
       </section>
 
