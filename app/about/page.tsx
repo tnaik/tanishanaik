@@ -41,10 +41,10 @@ export default function About() {
             creative and technical skills to craft intentional digital experiences.
           </p>
           <p className="m-0 max-w-[680px] text-[15px] leading-6 text-[#333] md:text-[17px] md:leading-7">
-            She designs at TrueMarkets and is building toliveby studio. Before that, she spent three years designing AI systems for enterprise at
-            AiFA Labs and led ideation on an AI research tool for civic tech at Infilla. She got her start in TV &amp; radio, producing social content and
-            exploring creative code for live music events. She studied computer science at Cal State Fullerton and hosted workshops &amp; designathons to get
-            students into art, design &amp; code.
+            Designing at TrueMarkets and building toliveby studio. Previously spent three years designing AI systems for enterprise at AiFA Labs
+            and led ideation on an AI research tool for civic tech at Infilla. Started out in TV &amp; radio, producing social content and exploring
+            creative code for live music events. Studied computer science at Cal State Fullerton and hosted workshops &amp; designathons to get students
+            into art, design &amp; code.
           </p>
           <p className="m-0 text-[15px] leading-6 text-[#333] md:text-[17px] md:leading-7">Reach out to chat about building meaningful digital experiences.</p>
           <ContactButtons />
