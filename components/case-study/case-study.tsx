@@ -78,8 +78,8 @@ const P = ({ children }: { children: ReactNode }) => (
   <p className="m-0 text-[15px] leading-6 text-[#333] md:text-[17px] md:leading-7">{children}</p>
 )
 
-const rowGrid = "md:grid md:grid-cols-[320px_minmax(0,720px)] md:gap-12"
-const indent = "md:pl-[392px]"
+const rowGrid = "lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[320px_minmax(0,720px)] xl:gap-12"
+const indent = "xl:pl-[392px]"
 
 /* ---------- infilla stats with count-up ---------- */
 
@@ -133,7 +133,7 @@ function InfillaStats() {
               ))}
             </span>
           </span>
-          <span className="mt-2 text-[56px] leading-[56px] font-light tracking-[-.05em] tabular-nums md:text-[72px] md:leading-[72px]">{s.value}</span>
+          <span className="mt-2 text-[56px] leading-[56px] font-light tracking-[-.05em] tabular-nums xl:text-[72px] xl:leading-[72px]">{s.value}</span>
           <span className="flex items-center text-[#737373]">
             {s.dot && <span aria-hidden="true" className="mr-2 inline-block h-[10px] w-[10px] rounded-full" style={{ background: s.dot }} />}
             {s.label}
@@ -180,8 +180,8 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
     switch (b.kind) {
       case "divider":
         return (
-          <div key={k} className={`px-5 pt-14 md:items-end md:px-6 md:pt-28 md:pb-2 ${rowGrid}`}>
-            <span className="hidden text-[15px] leading-[22px] text-[#737373] md:block">{b.sub}</span>
+          <div key={k} className={`px-5 pt-14 lg:items-end md:px-6 md:pt-28 md:pb-2 ${rowGrid}`}>
+            <span className="hidden text-[15px] leading-[22px] text-[#737373] lg:block">{b.sub}</span>
             <h2 className="m-0 text-[36px] leading-9 font-light tracking-[-.05em] text-[#a3a3a3] md:text-[64px] md:leading-[64px]">{b.word}</h2>
           </div>
         )
@@ -195,7 +195,7 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
             }`}
           >
             {cont ? (
-              <span className="hidden md:block" />
+              <span className="hidden lg:block" />
             ) : (
               <h2 className="m-0 flex gap-[10px] text-[15px] leading-[22px] font-medium md:gap-3">
                 {b.num && <span className="text-[#737373]">{b.num}</span>}
@@ -231,7 +231,7 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
         )
       case "quote":
         return (
-          <blockquote key={k} className={`m-0 flex flex-col gap-[10px] px-5 py-8 md:grid md:grid-cols-[320px_minmax(0,880px)] md:gap-12 md:px-6 md:py-12`}>
+          <blockquote key={k} className={`m-0 flex flex-col gap-[10px] px-5 py-8 lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[320px_minmax(0,880px)] xl:gap-12 md:px-6 md:py-12`}>
             <span className="text-[13px] text-[#737373] md:text-[15px] md:leading-[22px]">{b.label}</span>
             <div className="flex flex-col gap-4">
               <p

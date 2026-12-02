@@ -35,11 +35,6 @@
   },
   "blocks": [
    {
-    "kind": "divider",
-    "word": "results",
-    "sub": "what shipped and how it tested"
-   },
-   {
     "kind": "section",
     "num": "01",
     "title": "overview",
@@ -51,6 +46,11 @@
    },
    {
     "kind": "stats"
+   },
+   {
+    "kind": "divider",
+    "word": "results",
+    "sub": "what shipped and how it tested"
    },
    {
     "kind": "section",
