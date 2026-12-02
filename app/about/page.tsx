@@ -25,18 +25,18 @@ export default function About() {
   return (
     <div className="bg-white text-[13px] leading-[18px] text-[#111]">
       <SiteHeader />
-      <section className="flex flex-col gap-6 px-5 pt-10 pb-12 md:flex-row-reverse md:flex-wrap md:items-start md:justify-between md:gap-12 md:px-6 md:py-[72px]">
+      <section className="flex flex-col gap-6 px-5 pt-10 pb-12 md:flex-row-reverse md:items-start md:justify-between md:gap-10 md:px-6 md:py-16 lg:gap-12 lg:py-[72px]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/assets/site/portrait.jpg"
           alt="Portrait of Tanisha Naik"
-          className="block aspect-[3/4] w-32 object-cover md:mt-[42px] md:w-60"
+          className="block aspect-[3/4] w-32 flex-none object-cover md:mt-[42px] md:w-[200px] lg:w-60"
           style={{ objectPosition: "50% 35%" }}
         />
-        <div className="flex max-w-[820px] flex-col gap-5 md:flex-[1_1_560px] md:gap-6">
+        <div className="flex min-w-0 max-w-[820px] flex-col gap-5 md:flex-1 md:gap-6">
           <Link href="/" className="hidden w-fit items-center gap-1 text-[#737373] hover:text-[#111] md:inline-flex"><Arrow kind="left" />back home</Link>
           <h1 className="m-0 text-[48px] leading-[48px] font-semibold tracking-[-.055em] md:text-[88px] md:leading-[88px]">about</h1>
-          <p className="m-0 text-[24px] leading-8 tracking-[-.02em] text-[#9a9a9a] md:text-[36px] md:leading-[44px] md:tracking-[-.025em]">
+          <p className="m-0 text-[24px] leading-8 tracking-[-.02em] text-[#9a9a9a] md:text-[30px] md:leading-[38px] lg:text-[36px] lg:leading-[44px] lg:tracking-[-.025em]">
             <span className="text-[#111]">tanisha naik</span> is a design engineer &amp; tech artist based in <span className="text-[#111]">nyc</span>, bridging
             creative and technical skills to craft intentional digital experiences.
           </p>

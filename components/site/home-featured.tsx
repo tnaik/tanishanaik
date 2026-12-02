@@ -15,7 +15,7 @@ export function HomeFeatured() {
 
   return (
     <>
-      <div className="grid grid-cols-2 md:grid-cols-[repeat(auto-fit,minmax(300px,1fr))]" onMouseLeave={() => setHover(null)}>
+      <div className="grid grid-cols-2 lg:grid-cols-4" onMouseLeave={() => setHover(null)}>
         {FEATURED.map((f, i) => {
           const on = hover === i
           const dim = hover !== null && !on
@@ -52,7 +52,7 @@ export function HomeFeatured() {
               </span>
             </>
           )
-          const cls = `flex min-w-0 flex-col border-b border-[#e5e5e5] ${i % 2 === 0 ? "border-r" : ""} md:border-r text-left`
+          const cls = `flex min-w-0 flex-col border-b border-[#e5e5e5] ${i % 2 === 0 ? "border-r" : ""} lg:border-r text-left`
           const style = { transition: "opacity .3s", opacity: dim ? 0.4 : 1 }
           return f.overlay ? (
             <button

@@ -79,7 +79,7 @@ const P = ({ children }: { children: ReactNode }) => (
 )
 
 const rowGrid = "lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[320px_minmax(0,720px)] xl:gap-12"
-const indent = "xl:pl-[392px]"
+const indent = "lg:pl-[276px] xl:pl-[392px]"
 
 /* ---------- infilla stats with count-up ---------- */
 
