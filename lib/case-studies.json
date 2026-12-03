@@ -583,8 +583,8 @@
   "hero": {
    "type": "image",
    "src": "/assets/site/tu_1.jpg",
-   "alt": "Titan Universe — landing",
-   "caption": "Titan Universe — landing",
+   "alt": "Titan Universe landing page",
+   "caption": "Titan Universe landing page",
    "aspect": "16/9",
    "fit": "cover",
    "maxH": "640px",
@@ -598,7 +598,7 @@
     "title": "overview",
     "paragraphs": [
      "Titan Universe is Cal State Fullerton’s digital media hub, with multimedia content across news, entertainment, music, sports, and more.",
-     "It houses shows and programs produced by students — Titan TV, Titan Radio, OC News and others — giving students a platform to showcase their work and keep the campus informed and entertained."
+     "It houses shows and programs produced by students (Titan TV, Titan Radio, OC News and others), giving students a platform to showcase their work and keep the campus informed and entertained."
     ],
     "lede": "Cal State Fullerton’s student media, all in one place."
    },
@@ -700,7 +700,7 @@
       "color": "#a78bfa"
      },
      {
-      "text": "Clickable CTA content — new shows & content",
+      "text": "Clickable CTA content for new shows & content",
       "icon": {
        "viewBox": "0 0 24 24",
        "paths": "<path d=\"m9 9 5 12 1.8-5.2L21 14z\"></path><path d=\"M7.2 2.2 8 5.1\"></path><path d=\"m5.1 8-2.9-.8\"></path><path d=\"M14 4.1 12 6\"></path><path d=\"m6 12-1.9 2\"></path>"
@@ -774,7 +774,7 @@
       "color": "#f256dc"
      },
      {
-      "text": "Humans of Titan Comms — real stories from the team",
+      "text": "Humans of Titan Comms: real stories from the team",
       "icon": {
        "viewBox": "0 0 24 24",
        "paths": "<circle cx=\"9\" cy=\"8\" r=\"3\"></circle><path d=\"M3 20a6 6 0 0 1 12 0\"></path><circle cx=\"17\" cy=\"9\" r=\"2.5\"></circle><path d=\"M16 20h5a5 5 0 0 0-6.5-4.8\"></path>"
@@ -796,7 +796,7 @@
     "num": "03",
     "title": "what i learned",
     "paragraphs": [
-     "Time management and posting consistently, WordPress mechanics, and how users can efficiently navigate a site — plus monitoring engagement across social and site analytics."
+     "Time management and posting consistently, WordPress mechanics, and how users can efficiently navigate a site, plus monitoring engagement across social and site analytics."
     ],
     "lede": "Consistency matters as much as the design itself."
    },
