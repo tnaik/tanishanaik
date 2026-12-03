@@ -23,13 +23,13 @@ export default function Home() {
 
       <section
         id="about"
-        className="flex flex-col gap-5 px-5 pt-10 pb-12 md:items-start md:gap-8 md:px-6 md:pt-24 md:pb-16 lg:pt-[120px] lg:pb-[72px]"
+        className="flex flex-col gap-5 px-5 pt-10 pb-12 md:items-start md:gap-8 md:px-6 md:pt-24 md:pb-16 lg:flex-row-reverse lg:justify-between lg:gap-12 lg:pt-[120px] lg:pb-[72px]"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/assets/site/portrait.jpg"
           alt="Portrait of Tanisha Naik"
-          className="block h-40 w-32 flex-none object-cover md:h-[217px] md:w-[200px] lg:h-[293px] lg:w-[270px]"
+          className="block h-40 w-32 flex-none object-cover md:h-[217px] md:w-[200px] lg:mt-[9px] lg:h-[293px] lg:w-[270px]"
           style={{ objectPosition: "50% 35%" }}
         />
         <div className="flex min-w-0 max-w-[760px] flex-col gap-5">
