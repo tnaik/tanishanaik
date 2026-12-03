@@ -16,7 +16,7 @@ export type Media = {
 
 export type Block =
   | { kind: "divider"; word: string; sub: string }
-  | { kind: "section"; num: string; title: string; paragraphs: string[] }
+  | { kind: "section"; num: string; title: string; lede?: string; paragraphs: string[] }
   | { kind: "stats" }
   | { kind: "figure"; media: Media }
   | { kind: "grid"; cols: number; items: Media[] }

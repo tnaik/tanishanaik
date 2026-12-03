@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { useState } from "react"
 import { Lightbox } from "./lightbox"
+import { Arrow } from "./cta"
 import { FEATURED, OVERLAYS, type OverlayKey } from "@/lib/site"
 
 const EASE = "cubic-bezier(.2,.7,.2,1)"
@@ -14,7 +15,7 @@ export function HomeFeatured() {
 
   return (
     <>
-      <div className="grid grid-cols-2 md:grid-cols-[repeat(auto-fit,minmax(300px,1fr))]" onMouseLeave={() => setHover(null)}>
+      <div className="grid grid-cols-2 lg:grid-cols-4" onMouseLeave={() => setHover(null)}>
         {FEATURED.map((f, i) => {
           const on = hover === i
           const dim = hover !== null && !on
@@ -46,12 +47,12 @@ export function HomeFeatured() {
                 <span className="font-medium">{f.title}</span>
                 <span className={on ? "text-[#111]" : "text-[#737373]"}>
                   <span className="md:hidden">{f.caption}</span>
-                  <span className="hidden md:inline">{on ? "view →" : f.caption}</span>
+                  <span className="hidden items-center gap-1 md:inline-flex">{on ? <>view<Arrow /></> : f.caption}</span>
                 </span>
               </span>
             </>
           )
-          const cls = `flex min-w-0 flex-col border-b border-[#e5e5e5] ${i % 2 === 0 ? "border-r" : ""} md:border-r text-left`
+          const cls = `flex min-w-0 flex-col border-b border-[#e5e5e5] ${i % 2 === 0 ? "border-r" : ""} lg:border-r text-left`
           const style = { transition: "opacity .3s", opacity: dim ? 0.4 : 1 }
           return f.overlay ? (
             <button

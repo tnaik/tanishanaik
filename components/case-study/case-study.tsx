@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react"
 import { SiteHeader } from "@/components/site/site-header"
 import { SiteFooter } from "@/components/site/site-footer"
 import { Lightbox, type LightboxItem } from "@/components/site/lightbox"
+import { Arrow } from "@/components/site/cta"
 import type { Block, CaseStudyData, Icon, Media } from "./types"
 
 const TEAL = "#4ecdc4"
@@ -77,8 +78,8 @@ const P = ({ children }: { children: ReactNode }) => (
   <p className="m-0 text-[15px] leading-6 text-[#333] md:text-[17px] md:leading-7">{children}</p>
 )
 
-const rowGrid = "md:grid md:grid-cols-[320px_minmax(0,720px)] md:gap-12"
-const indent = "md:pl-[392px]"
+const rowGrid = "lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[320px_minmax(0,720px)] xl:gap-12"
+const indent = "lg:pl-[276px] xl:pl-[392px]"
 
 /* ---------- infilla stats with count-up ---------- */
 
@@ -132,7 +133,7 @@ function InfillaStats() {
               ))}
             </span>
           </span>
-          <span className="mt-2 text-[56px] leading-[56px] font-light tracking-[-.05em] tabular-nums md:text-[72px] md:leading-[72px]">{s.value}</span>
+          <span className="mt-2 text-[56px] leading-[56px] font-light tracking-[-.05em] tabular-nums xl:text-[72px] xl:leading-[72px]">{s.value}</span>
           <span className="flex items-center text-[#737373]">
             {s.dot && <span aria-hidden="true" className="mr-2 inline-block h-[10px] w-[10px] rounded-full" style={{ background: s.dot }} />}
             {s.label}
@@ -179,8 +180,8 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
     switch (b.kind) {
       case "divider":
         return (
-          <div key={k} className={`px-5 pt-14 md:items-end md:px-6 md:pt-28 md:pb-2 ${rowGrid}`}>
-            <span className="hidden text-[15px] leading-[22px] text-[#737373] md:block">{b.sub}</span>
+          <div key={k} className={`px-5 pt-14 lg:items-end md:px-6 md:pt-28 md:pb-2 ${rowGrid}`}>
+            <span className="hidden text-[15px] leading-[22px] text-[#737373] lg:block">{b.sub}</span>
             <h2 className="m-0 text-[36px] leading-9 font-light tracking-[-.05em] text-[#a3a3a3] md:text-[64px] md:leading-[64px]">{b.word}</h2>
           </div>
         )
@@ -194,7 +195,7 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
             }`}
           >
             {cont ? (
-              <span className="hidden md:block" />
+              <span className="hidden lg:block" />
             ) : (
               <h2 className="m-0 flex gap-[10px] text-[15px] leading-[22px] font-medium md:gap-3">
                 {b.num && <span className="text-[#737373]">{b.num}</span>}
@@ -202,6 +203,11 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
               </h2>
             )}
             <div className="flex flex-col gap-4 md:gap-5">
+              {b.lede && (
+                <p className="m-0 text-[20px] leading-[26px] font-semibold tracking-[-.025em] text-[#111] md:text-[28px] md:leading-[34px] md:tracking-[-.03em]">
+                  {b.lede}
+                </p>
+              )}
               {b.paragraphs.map((t, i) => (
                 <P key={i}>{t}</P>
               ))}
@@ -230,7 +236,7 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
         )
       case "quote":
         return (
-          <blockquote key={k} className={`m-0 flex flex-col gap-[10px] px-5 py-8 md:grid md:grid-cols-[320px_minmax(0,880px)] md:gap-12 md:px-6 md:py-12`}>
+          <blockquote key={k} className={`m-0 flex flex-col gap-[10px] px-5 py-8 lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[320px_minmax(0,880px)] xl:gap-12 md:px-6 md:py-12`}>
             <span className="text-[13px] text-[#737373] md:text-[15px] md:leading-[22px]">{b.label}</span>
             <div className="flex flex-col gap-4">
               <p
@@ -313,7 +319,7 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
               <span className="text-[#737373]">{b.label}</span>
               <span className="text-[32px] leading-8 font-semibold tracking-[-.05em] md:text-[56px] md:leading-[56px]">{b.title}</span>
             </span>
-            <span className="text-[24px] leading-8 md:text-[32px] md:leading-10">→</span>
+            <span className="flex-none pb-1"><span className="md:hidden"><Arrow size={28} /></span><span className="hidden md:block"><Arrow size={40} /></span></span>
           </Link>
         )
     }
@@ -323,7 +329,7 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
     <div className="bg-white text-[13px] leading-[18px] text-[#111]">
       <SiteHeader />
       <section className="flex flex-col gap-4 px-5 pt-10 pb-8 md:gap-6 md:px-6 md:pt-[72px] md:pb-12">
-        <Link href="/#projects" className="hidden text-[#737373] hover:opacity-70 md:block">← back to projects</Link>
+        <Link href="/#projects" className="hidden w-fit items-center gap-1 text-[#737373] hover:text-[#111] md:inline-flex"><Arrow kind="left" />back to projects</Link>
         <span className="text-[#737373]">{data.kicker}</span>
         <h1 className="m-0 text-[48px] leading-[48px] font-semibold tracking-[-.055em] md:text-[88px] md:leading-[88px]">{data.title}</h1>
         <p className="m-0 max-w-[880px] text-[19px] leading-[26px] tracking-[-.015em] text-[#595959] md:text-[26px] md:leading-[34px] md:tracking-[-.02em]">{data.dek}</p>
@@ -335,7 +341,10 @@ export function CaseStudy({ data }: { data: CaseStudyData }) {
               <div key={label} className="flex flex-col gap-1">
                 <span className="text-[#737373]">{label}</span>
                 {href ? (
-                  <a href={href} target="_blank" rel="noopener" className="hover:opacity-70">{value}</a>
+                  <a href={href} target="_blank" rel="noopener" className="inline-flex w-fit items-center gap-1 hover:opacity-70">
+                    {value.replace(/\s*↗$/, "")}
+                    <Arrow kind="up-right" size={13} />
+                  </a>
                 ) : (
                   <span>{value}</span>
                 )}

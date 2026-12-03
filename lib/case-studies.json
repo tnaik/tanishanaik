@@ -35,11 +35,6 @@
   },
   "blocks": [
    {
-    "kind": "divider",
-    "word": "results",
-    "sub": "what shipped and how it tested"
-   },
-   {
     "kind": "section",
     "num": "01",
     "title": "overview",
@@ -47,10 +42,16 @@
      "City planners use Infilla Forum to ask zoning questions and search past expert-reviewed answers. But 38.5% of searches were failing: users got zero results or got lost in 51+ irrelevant ones.",
      "I led feature ideation with a 6-person team to explore how AI could help busy planners find answers quickly, with confidence in where they came from.",
      "Forum runs in cities like NYC and San Francisco, so failed searches have real costs: duplicate questions, buried answers and time lost hunting for information that already exists."
-    ]
+    ],
+    "lede": "38.5% of searches on Infilla Forum were failing."
    },
    {
     "kind": "stats"
+   },
+   {
+    "kind": "divider",
+    "word": "results",
+    "sub": "what shipped and how it tested"
    },
    {
     "kind": "section",
@@ -59,7 +60,8 @@
     "paragraphs": [
      "We turned Forum’s keyword search into AI-enhanced search that puts transparency over automation. Semantic search catches keyword variations, filters are suggested from the query, and new Add Attachment and Add Address filters narrow results by context.",
      "One view now pulls Forum posts, local code, state law and external documents. The standout was the side panel: click a result to see AI highlights, why it surfaced and a link to the source, without leaving the page."
-    ]
+    ],
+    "lede": "AI that works behind the search bar, not in front of it."
    },
    {
     "kind": "grid",
@@ -140,7 +142,8 @@
     "title": "validation & testing",
     "paragraphs": [
      "We tested an interactive Figma prototype with 5 planners in 30-minute sessions. The side panel got strong feedback. People search in different ways, so we kept multiple entry points, and early confusion about the new filters led us to add onboarding tooltips."
-    ]
+    ],
+    "lede": "Five planners tested it, and the side panel stood out."
    },
    {
     "kind": "figure",
@@ -214,7 +217,8 @@
     "paragraphs": [
      "We started with 2,455 search events from the SF Forum. 12% returned zero results because of keyword matching (hyphens, abbreviations, typos), and 26.5% returned too many to be useful.",
      "We reviewed 10+ AI platforms, including ChatGPT, Gemini, Perplexity and NYC’s MyCity Chatbot. AI search is still new in civic spaces, so we borrowed patterns from adjacent products."
-    ]
+    ],
+    "lede": "We started with 2,455 real searches and the people behind them."
    },
    {
     "kind": "grid",
@@ -271,7 +275,8 @@
     "paragraphs": [
      "We first assumed we’d build a chatbot that explains regulations in plain language. The survey and stakeholders said otherwise: planners verify citations themselves and want to trace each answer to the exact code.",
      "So we pivoted to “invisible AI”. Instead of an interpreter up front, AI works behind the scenes, catching keyword variations, pulling sources together and writing quick highlights, while users stay in control of verification."
-    ]
+    ],
+    "lede": "Planners didn’t want a chatbot. They wanted to check the code."
    },
    {
     "kind": "cards",
@@ -311,7 +316,8 @@
     "title": "future ideas",
     "paragraphs": [
      "Ordering results by user role, flagging outdated code and a mobile version for use in the field."
-    ]
+    ],
+    "lede": "Next: smarter ordering, fresher sources and a mobile version."
    },
    {
     "kind": "columns",
@@ -390,7 +396,8 @@
     "title": "cerebro mark",
     "paragraphs": [
      "The Cerebro mark, designed to sit on both dark and light surfaces across the product suite."
-    ]
+    ],
+    "lede": "One mark that holds up on dark and light surfaces."
    },
    {
     "kind": "grid",
@@ -424,7 +431,8 @@
     "title": "carousels",
     "paragraphs": [
      "LinkedIn carousels · 4 series, 28 frames. One series shown below."
-    ]
+    ],
+    "lede": "Four LinkedIn series built on one reusable system."
    },
    {
     "kind": "grid",
@@ -498,7 +506,8 @@
     "title": "campaign",
     "paragraphs": [
      "Banner, feed and square formats for the SASA launch, AI Summit New York and SAP Sapphire Madrid."
-    ]
+    ],
+    "lede": "Campaign graphics for the SASA launch and two global events."
    },
    {
     "kind": "figure",
@@ -574,8 +583,8 @@
   "hero": {
    "type": "image",
    "src": "/assets/site/tu_1.jpg",
-   "alt": "Titan Universe — landing",
-   "caption": "Titan Universe — landing",
+   "alt": "Titan Universe landing page",
+   "caption": "Titan Universe landing page",
    "aspect": "16/9",
    "fit": "cover",
    "maxH": "640px",
@@ -589,8 +598,9 @@
     "title": "overview",
     "paragraphs": [
      "Titan Universe is Cal State Fullerton’s digital media hub, with multimedia content across news, entertainment, music, sports, and more.",
-     "It houses shows and programs produced by students — Titan TV, Titan Radio, OC News and others — giving students a platform to showcase their work and keep the campus informed and entertained."
-    ]
+     "It houses shows and programs produced by students (Titan TV, Titan Radio, OC News and others), giving students a platform to showcase their work and keep the campus informed and entertained."
+    ],
+    "lede": "Cal State Fullerton’s student media, all in one place."
    },
    {
     "kind": "figure",
@@ -612,7 +622,8 @@
     "title": "design process",
     "paragraphs": [
      "To start the redesign, I examined pain points within the site, gathering responses from colleagues on visual, heuristic and efficiency changes that wouldn’t disrupt the site for other users. I narrowed the approach to three pain points."
-    ]
+    ],
+    "lede": "Three pain points shaped the redesign."
    },
    {
     "kind": "cards",
@@ -653,7 +664,7 @@
      "src": "/assets/site/tu_old.jpg",
      "alt": "Old landing page, in need of a revamp",
      "caption": "Old landing page, in need of a revamp",
-     "aspect": "844/498",
+     "aspect": "800/453",
      "fit": "contain",
      "maxH": "640px",
      "bg": "#f7f7f7",
@@ -689,7 +700,7 @@
       "color": "#a78bfa"
      },
      {
-      "text": "Clickable CTA content — new shows & content",
+      "text": "Clickable CTA content for new shows & content",
       "icon": {
        "viewBox": "0 0 24 24",
        "paths": "<path d=\"m9 9 5 12 1.8-5.2L21 14z\"></path><path d=\"M7.2 2.2 8 5.1\"></path><path d=\"m5.1 8-2.9-.8\"></path><path d=\"M14 4.1 12 6\"></path><path d=\"m6 12-1.9 2\"></path>"
@@ -763,7 +774,7 @@
       "color": "#f256dc"
      },
      {
-      "text": "Humans of Titan Comms — real stories from the team",
+      "text": "Humans of Titan Comms: real stories from the team",
       "icon": {
        "viewBox": "0 0 24 24",
        "paths": "<circle cx=\"9\" cy=\"8\" r=\"3\"></circle><path d=\"M3 20a6 6 0 0 1 12 0\"></path><circle cx=\"17\" cy=\"9\" r=\"2.5\"></circle><path d=\"M16 20h5a5 5 0 0 0-6.5-4.8\"></path>"
@@ -785,8 +796,9 @@
     "num": "03",
     "title": "what i learned",
     "paragraphs": [
-     "Time management and posting consistently, WordPress mechanics, and how users can efficiently navigate a site — plus monitoring engagement across social and site analytics."
-    ]
+     "Time management and posting consistently, WordPress mechanics, and how users can efficiently navigate a site, plus monitoring engagement across social and site analytics."
+    ],
+    "lede": "Consistency matters as much as the design itself."
    },
    {
     "kind": "figure",
@@ -880,7 +892,8 @@
     "paragraphs": [
      "At Cal State Fullerton, ACM (Association for Computing Machinery) is a community fostering innovation, collaboration and inclusivity in technology — building future industry leaders through free workshops, social events and guest speakers.",
      "ACM consists of five pillars: Design, Algorithms, Development, NodeBuds and General, so members can explore which pathway fits their interests and career goals."
-    ]
+    ],
+    "lede": "A student community for anyone curious about tech."
    },
    {
     "kind": "figure",
@@ -903,7 +916,8 @@
     "paragraphs": [
      "Starting in 2022, I joined design workshops and learned 3D modeling in Spline, UX design and design trends, then applied as a Design Officer to contribute to the curriculum.",
      "As Design Team Lead since 2023, I deliver design and front-end workshops to audiences of 30+ students — creating content on UI/UX principles, prototyping in Figma, and planning curriculum across visual design and front-end development."
-    ]
+    ],
+    "lede": "From workshop attendee to Design Officer."
    },
    {
     "kind": "figure",
@@ -925,7 +939,8 @@
     "title": "workshops & activities",
     "paragraphs": [
      "Workshops included Intro to CSS, Creative Coding, Redesigning Favorite Websites, Drafting UX Case Studies, Figma Basics, and How to Win a Designathon — plus mini portfolio competitions, guest speaker Q&As, and online designathons with FullyBeyond."
-    ]
+    ],
+    "lede": "Workshops that made design and code approachable."
    },
    {
     "kind": "grid",
@@ -1038,7 +1053,8 @@
     "title": "the prompt",
     "paragraphs": [
      "Design a digital experience that celebrates the spirit of White Day (March 14), as a website or mobile app, focused on a unique experience that captures the essence of love and connection."
-    ]
+    ],
+    "lede": "Design a digital experience for White Day, in 3 hours."
    },
    {
     "kind": "figure",
@@ -1061,7 +1077,8 @@
     "paragraphs": [
      "This digital time capsule addresses the problem of preserving personal memories so they can be easily accessed and shared over time. Meaningful moments, stories and connections can be lost as technology and life evolve.",
      "MemoryBox keeps them safe and accessible to future generations — a lasting archive that keeps memories connected to the people who matter most."
-    ]
+    ],
+    "lede": "A digital time capsule for the moments worth keeping."
    },
    {
     "kind": "section",
@@ -1069,7 +1086,8 @@
     "title": "discovery & research",
     "paragraphs": [
      "I surveyed close friends with one question: when you think of love, what do you think of? Physical mementos hold emotional value but deteriorate or get lost, while digital solutions often lack emotional depth. MemoryBox bridges that gap."
-    ]
+    ],
+    "lede": "Physical mementos fade. The feelings behind them don’t."
    },
    {
     "kind": "grid",
@@ -1113,7 +1131,8 @@
     "title": "design process",
     "paragraphs": [
      "Users create personalized digital time capsules for specific relationships, platonic or romantic. The interface prioritizes simplicity and emotional resonance with soft colors, intuitive navigation, and animations that evoke nostalgia. Each capsule holds photos, messages and stickers."
-    ]
+    ],
+    "lede": "Simple, personal capsules for each relationship."
    },
    {
     "kind": "figure",
@@ -1174,7 +1193,8 @@
     "title": "what i learned",
     "paragraphs": [
      "This project reinforced the importance of emotional design and how technology can preserve human connections. Building a full project in 3 hours taught us to prioritize the main concept over details that can be refined later."
-    ]
+    ],
+    "lede": "Emotional design is what makes technology feel human."
    },
    {
     "kind": "columns",

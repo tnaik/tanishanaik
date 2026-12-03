@@ -1,5 +1,7 @@
 "use client"
 
+import { X } from "lucide-react"
+import { Arrow, CTA_OUTLINE, ICON_STROKE } from "./cta"
 import { useCallback, useEffect, useRef, useState, type PointerEvent, type WheelEvent } from "react"
 
 export type LightboxItem = { type: "image" | "video"; src: string; alt: string; poster?: string }
@@ -85,7 +87,7 @@ export function Lightbox({
     if (d && !d.moved && isImage) setZoom(zs > 1 ? 1 : 2.5)
   }
 
-  const btn = "border border-[#111] bg-transparent px-3 py-[7px] text-[13px] font-medium text-[#111] cursor-pointer"
+  const btn = `${CTA_OUTLINE} min-w-9 cursor-pointer`
 
   return (
     <div
@@ -120,7 +122,7 @@ export function Lightbox({
           )}
         </span>
         <button onClick={onClose} aria-label="Close" className="-my-3 py-3 pl-4 font-medium">
-          close ✕
+          <span className="inline-flex items-center gap-1">close<X aria-hidden="true" size={14} strokeWidth={ICON_STROKE} /></span>
         </button>
       </div>
       <div className="flex min-h-0 flex-1 items-center justify-center px-0 md:px-6">
@@ -165,13 +167,13 @@ export function Lightbox({
       </div>
       <div className="flex items-center justify-between gap-4 px-5 pt-[18px] pb-[22px] md:px-6" onClick={(e) => e.stopPropagation()}>
         {many ? (
-          <button className={btn} onClick={() => go(-1)} aria-label="Previous">← prev</button>
+          <button className={`${CTA_OUTLINE} gap-1`} onClick={() => go(-1)} aria-label="Previous"><Arrow kind="left" />prev</button>
         ) : (
           <span />
         )}
         <span className="flex-1 text-center text-[#737373]">{cur?.alt}</span>
         {many ? (
-          <button className={btn} onClick={() => go(1)} aria-label="Next">next →</button>
+          <button className={`${CTA_OUTLINE} gap-1`} onClick={() => go(1)} aria-label="Next">next<Arrow /></button>
         ) : (
           <span />
         )}

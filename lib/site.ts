@@ -35,7 +35,7 @@ export type Featured = {
 
 export const FEATURED: Featured[] = [
   { title: "titan radio", caption: "creative code", overlay: "radio", video: "/assets/site/titan-radio.mp4", poster: "/assets/site/titan-radio-poster.jpg", alt: "Creative Code Boiler Room Graphic for Titan Radio" },
-  { title: "figma afterimage", caption: "art installation", overlay: "afterimage", video: "/assets/site/rays-tile.mp4", poster: "/assets/site/rays-poster.jpg", alt: "Rays, a looping light piece from Afterimage, a Figma art installation" },
+  { title: "figma afterimage", caption: "art installation", overlay: "afterimage", video: "/assets/site/rays-tile.mp4", poster: "/assets/site/rays-tile-poster.jpg", alt: "Rays, a looping light piece from Afterimage, a Figma art installation" },
   { title: "infilla", caption: "presenting in sf", href: "/case-studies/infilla", image: "/assets/site/featured-infilla.jpg", alt: "Presenting Infilla Project in SF" },
   { title: "memorybox", caption: "mockup", href: "/case-studies/memory-box", image: "/assets/site/featured-memorybox.jpg", alt: "Memorybox Mockup" },
 ]

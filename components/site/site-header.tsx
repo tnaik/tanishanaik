@@ -3,6 +3,8 @@
 import Link from "next/link"
 import { useEffect, useState } from "react"
 import { EmailLink } from "./email-link"
+import { Plus, X } from "lucide-react"
+import { ICON_STROKE } from "./cta"
 import { LINKEDIN_URL, MENU, RESUME_URL, X_URL } from "@/lib/site"
 
 const EASE = "cubic-bezier(.2,.7,.2,1)"
@@ -80,7 +82,7 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
         <div className="flex items-center justify-between">
           <span className="text-[20px] leading-6 font-bold tracking-[-.05em]">tanisha naik</span>
           <button onClick={close} aria-label="Close menu" className="-my-3 py-3 pl-4 font-medium">
-            close ✕
+            <span className="inline-flex items-center gap-1">close<X aria-hidden="true" size={14} strokeWidth={ICON_STROKE} /></span>
           </button>
         </div>
         <nav aria-label="Primary" className="mt-12 flex flex-col border-t border-[#e5e5e5]">
@@ -103,9 +105,12 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
                   className="flex w-full items-center justify-between py-4 text-left text-[32px] leading-9 font-medium tracking-[-.04em]"
                 >
                   <span>{s.label}</span>
-                  <span aria-hidden="true" style={{ transition: `transform .35s ${EASE}`, transform: `rotate(${open ? 45 : 0}deg)` }}>
-                    +
-                  </span>
+                  <Plus
+                    aria-hidden="true"
+                    size={24}
+                    strokeWidth={ICON_STROKE}
+                    style={{ transition: `transform .35s ${EASE}`, transform: `rotate(${open ? 45 : 0}deg)` }}
+                  />
                 </button>
                 <div
                   className="grid"
